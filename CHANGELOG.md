@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Adds .NET 11. Multi-target libraries keep their existing frameworks and add net11. Single-target libraries are net11.
+
+
 ## 1.0.2
 
 - Pack `nuget.png` as the NuGet gallery icon.

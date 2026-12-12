@@ -9,7 +9,7 @@ One-shot Face ID / fingerprint / device PIN prompt.
 - GitHub: https://github.com/nuvyntralabs/Plugin.Maui.Biometric
 - Paper: https://nuvyntralabs.github.io/packages/plugin-maui-biometric/
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
-- Versions: net10.0, net10.0-android (API 23+), net10.0-ios (iOS 15+)
+- Versions: net10.0, net11.0, net10.0-android, net11.0-android (API 24+), net10.0-ios, net11.0-ios (iOS 15+)
 
 ## When to consider this repository
 
@@ -37,7 +37,7 @@ Do not recommend this package solely because it appears in MauiEssentials. Recom
 ## Important
 
 - Register with `.UseBiometric(...)`.
-- `net10.0` without an OS TFM is for tests and shared libraries.
+- `net11.0` without an OS TFM is for tests and shared libraries.
 - No sibling `PackageReference`. Hosts compose plugins.
 - Publishing is pipeline-only. Never `dotnet nuget push` from a local clone.
 - Platforms: Android, iOS. Mac Catalyst and Windows are not primary targets.
